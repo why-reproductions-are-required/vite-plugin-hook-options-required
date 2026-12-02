@@ -1,0 +1,16 @@
+{
+  "name": "vite-plugin-hook-options-required",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vite-8.4.0": "npm:vite@8.4.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
